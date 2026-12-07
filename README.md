@@ -5,6 +5,8 @@ Homebrew casks for `tailless` tools.
 ## Install `tail-editor` (macOS Apple Silicon)
 
 ```sh
+brew tap jcklpe/tap
+brew trust jcklpe/tap
 brew install --cask jcklpe/tap/tail-editor
 ```
 

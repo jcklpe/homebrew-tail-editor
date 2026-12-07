@@ -2,8 +2,7 @@ cask "tail-editor" do
   version "0.1.0"
   sha256 "3b0b3d53c867b57c9b77538af341213cd855dba90554921d5c1fa959e680105e"
 
-  url "https://github.com/jcklpe/tail-editor/releases/download/v#{version}/tail-editor_#{version}_aarch64.dmg",
-      verified: "github.com/jcklpe/tail-editor/"
+  url "https://github.com/jcklpe/tail-editor/releases/download/v#{version}/tail-editor_#{version}_aarch64.dmg"
   name "tail-editor"
   desc "Distraction-free, local-first writing and publishing editor"
   homepage "https://github.com/jcklpe/tail-editor"

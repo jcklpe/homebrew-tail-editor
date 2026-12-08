@@ -1,5 +1,7 @@
 # homebrew-tail-editor
 
+![Tail Editor Homebrew tap](assets/readme-banner.png)
+
 Official Homebrew tap for [`tail-editor`](https://github.com/jcklpe/tail-editor).
 
 ## Install `tail-editor` (macOS Apple Silicon)
